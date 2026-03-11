@@ -1,0 +1,6 @@
+@import "tailwindcss";
+
+body {
+  @apply bg-[#FFDE00] text-black antialiased;
+  font-family: 'Comic Sans MS', 'Chalkboard SE', sans-serif;
+}
